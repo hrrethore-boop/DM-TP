@@ -1,10 +1,3 @@
-# -*- coding: utf-8 -*-
-"""
-Created on Tue May  5 11:54:33 2026
-
-@author: ordig
-"""
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
